@@ -27,7 +27,7 @@ The following table illustrates the execution time improvements achieved across 
 | `sandmark.umz` | 14.85s | 2.12s | **~7.0x Faster** |
 | `advent.umz` | 2.10s | 0.45s | **~4.6x Faster** |
 
-> **Note:** The `sandmark.umz1` test saw the most significant improvement, as its complex array manipulations directly benefited from our memory allocation and bounds-checking optimizations.
+> **Note:** The `sandmark.umz` test saw the most significant improvement, as its complex array manipulations directly benefited from our memory allocation and bounds-checking optimizations.
 
 ---
 
